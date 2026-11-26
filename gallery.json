@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-17",
+  "updated": "2026-11-26",
   "wikis": [
     {
       "id": "linkedin-ghostwriter",
@@ -14,10 +14,10 @@
       "id": "client-update-writer",
       "name": "Client Update Writer",
       "category": "marketing",
-      "description": "Keep clients informed with clear updates written from your notes, reports, and past work.",
-      "about": "Write regular client updates from the material you already have. For marketers and consultants sharing campaign progress, results, deliverables, or product changes with clients.\n\n1. Set up: say \"Set me up.\" and tell it about your work, your first client, and how you write to them. Share a past update so it can learn your style.\n\n2. Write: say \"Write this week's update for [client] from these notes.\" Add your notes or a report. It reads the client background and previous updates, asks for essential missing facts, then writes and saves a draft.\n\n3. Revise: say \"Shorten this update and put the request first.\" It edits the same file. Review the result and send it through your usual channel.\n\n4. Add clients: say \"Add a client: …\" to save their background and keep their source material and updates separate.\n\nA compact guide puts common prompts in one table, with copy buttons, file locations, and a worked example.",
+      "description": "One folder per client for clear updates without mixing accounts, numbers, or tone.",
+      "about": "Write clear, accurate client updates from your notes and reports—with one isolated folder per client. For marketers, agencies, and consultants managing multiple accounts who want every update tailored to its reader.\n\n1. Set up: say \"Set me up.\" and tell it about your work, your first client, and how you write to them. Share a past update so it can match your voice.\n\n2. Write: say \"Write this week's update for [client] from these notes.\" Paste your notes or drop reports into that client's folder. It reads only that client's profile and past updates, asks for essential missing facts, then writes and saves a draft.\n\n3. Revise and follow up: ask for edits and save lasting style tweaks as that client's default. Say \"Sent to [client].\" or log a client reply to keep statuses and blockers up to date.\n\n4. Add clients: say \"Add a client: …\" to create a dedicated folder and dashboard entry so every account stays separate.\n\nAn interactive Client Dashboard tracks every client's channel, reporting preferences, weekly status, pending client blockers, and one-click links to their profile and latest update.",
       "repo": "https://github.com/stashbase-org/template-client-update-writer",
-      "screenshot": "https://assets.stashbase.ai/wikis/client-update-writer/screenshots/cover-b7f83d19.jpg"
+      "screenshot": "https://assets.stashbase.ai/wikis/client-update-writer/screenshots/cover-350c6751.jpg"
     },
     {
       "id": "llm-wiki-for-papers",
