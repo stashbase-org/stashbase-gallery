@@ -65,15 +65,6 @@
       "screenshot": "https://assets.stashbase.ai/wikis/workout-tracker/screenshots/cover-59bf3f2b.jpg"
     },
     {
-      "id": "paper-tracker-for-industry",
-      "name": "Paper Tracker for Industry",
-      "category": "research",
-      "description": "Keep up with the AI papers that matter for your work, without reading them all.",
-      "about": "Follow new AI research and see what it changes for your work. For analysts, investors, and other professionals who need to keep up with AI but don't do research for a living.\n\nTell the Agent what you do and which views you're tracking. It pulls the papers the AI community is paying attention to from Hugging Face Daily Papers, picks out the ones that support or challenge your views, and explains why in a short digest. Ask about a trend, a view, or a paper, and get an answer from your paper library, with sources.",
-      "repo": "https://github.com/stashbase-org/template-paper-tracker-for-industry",
-      "screenshot": "https://assets.stashbase.ai/wikis/paper-tracker-for-industry/screenshots/cover-1247eb21.jpg"
-    },
-    {
       "id": "resume-builder",
       "name": "Resume Builder",
       "category": "career",
@@ -81,6 +72,15 @@
       "about": "Build your resume with an Agent that interviews you first. For students and early-career job seekers, whether it's your first resume or your old one undersells you.\n\nStart with your current resume or LinkedIn profile. The Agent asks about what's missing, like what you did yourself and what came of it, then writes a one-page resume from your answers. Paste a job description and it writes a version for that job, picking from everything you've told it, plus a cover letter if you need one.",
       "repo": "https://github.com/stashbase-org/template-resume-builder",
       "screenshot": "https://assets.stashbase.ai/wikis/resume-builder/screenshots/cover-1a44d4fa.jpg"
+    },
+    {
+      "id": "paper-tracker-for-industry",
+      "name": "Paper Tracker for Industry",
+      "category": "research",
+      "description": "Keep up with the AI papers that matter for your work, without reading them all.",
+      "about": "Follow new AI research and see what it changes for your work. For analysts, investors, and other professionals who need to keep up with AI but don't do research for a living.\n\nTell the Agent what you do and which views you're tracking. It pulls the papers the AI community is paying attention to from Hugging Face Daily Papers, picks out the ones that support or challenge your views, and explains why in a short digest. Ask about a trend, a view, or a paper, and get an answer from your paper library, with sources.",
+      "repo": "https://github.com/stashbase-org/template-paper-tracker-for-industry",
+      "screenshot": "https://assets.stashbase.ai/wikis/paper-tracker-for-industry/screenshots/cover-1247eb21.jpg"
     }
   ],
   "personas": [
