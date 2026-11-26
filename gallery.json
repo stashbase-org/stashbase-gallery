@@ -20,15 +20,6 @@
       "screenshot": "https://assets.stashbase.ai/wikis/client-update-writer/screenshots/cover-350c6751.jpg"
     },
     {
-      "id": "llm-wiki-for-papers",
-      "name": "LLM Wiki for Papers",
-      "category": "research",
-      "description": "See how the papers in your research area fit together, in a wiki that stays current as you add more.",
-      "about": "Turn the papers in your research area into a wiki, following Andrej Karpathy's LLM Wiki idea. For grad students and researchers who read a lot of papers in one area and want to see how they fit together.\n\n1. Set up: say \"Set me up.\" and answer four quick questions about your area, your current work, and the papers you have. It builds a wiki from your papers.\n\n2. Add papers: drop PDFs into the library folder and say \"Add the new papers.\", or paste a link: \"Add arxiv.org/abs/…\". Each paper gets its own page, its connections to the others, and a place in the topic pages: who builds on whom, which results can be compared, where they disagree.\n\n3. Ask: \"How do … and … compare?\" The answer comes from the wiki, with sources. What you settle is kept: findings about the papers go back into the wiki, and your own ideas and drafts, like a related work section, go into your notes.\n\n4. Check: say \"Check the wiki.\" every so often. It fixes conflicts and missing connections, and suggests the papers to add next.\n\nA dashboard shows your topics and how settled each one is, every paper with its main point and connections, what you're working on, and how the wiki has grown.",
-      "repo": "https://github.com/stashbase-org/template-llm-wiki-for-papers",
-      "screenshot": "https://assets.stashbase.ai/wikis/llm-wiki-for-papers/screenshots/cover-cb492a4a.jpg"
-    },
-    {
       "id": "cartoon-explainer-video",
       "name": "Cartoon Explainer Video",
       "category": "video",
@@ -36,6 +27,15 @@
       "about": "Turn an idea into a short cartoon explainer video, starring a cartoon of you. For builders and creators who want to explain an idea on X or LinkedIn without filming, editing, or recording their voice.\n\n1. Set up: say \"Set me up.\" and answer a few questions. Paste the included prompt into ChatGPT with a photo of you to get your character in 35 poses, then watch it move in a quick test.\n\n2. Make a video: say \"Make a video about …\". A script comes back first, with the parts, the headline of each, and what's on screen. Change anything you like.\n\n3. Watch it: say \"Looks good.\" and the video is built, with the camera walking from page to page and moving in on the moments that matter.\n\n4. Export: say \"Export it.\" to get an MP4, ready to post.",
       "repo": "https://github.com/stashbase-org/template-cartoon-explainer-video",
       "screenshot": "https://assets.stashbase.ai/wikis/cartoon-explainer-video/screenshots/cover-6853422b.jpg"
+    },
+    {
+      "id": "llm-wiki-for-papers",
+      "name": "LLM Wiki for Papers",
+      "category": "research",
+      "description": "See how the papers in your research area fit together, in a wiki that stays current as you add more.",
+      "about": "Turn the papers in your research area into a wiki, following Andrej Karpathy's LLM Wiki idea. For grad students and researchers who read a lot of papers in one area and want to see how they fit together.\n\n1. Set up: say \"Set me up.\" and answer four quick questions about your area, your current work, and the papers you have. It builds a wiki from your papers.\n\n2. Add papers: drop PDFs into the library folder and say \"Add the new papers.\", or paste a link: \"Add arxiv.org/abs/…\". Each paper gets its own page, its connections to the others, and a place in the topic pages: who builds on whom, which results can be compared, where they disagree.\n\n3. Ask: \"How do … and … compare?\" The answer comes from the wiki, with sources. What you settle is kept: findings about the papers go back into the wiki, and your own ideas and drafts, like a related work section, go into your notes.\n\n4. Check: say \"Check the wiki.\" every so often. It fixes conflicts and missing connections, and suggests the papers to add next.\n\nA dashboard shows your topics and how settled each one is, every paper with its main point and connections, what you're working on, and how the wiki has grown.",
+      "repo": "https://github.com/stashbase-org/template-llm-wiki-for-papers",
+      "screenshot": "https://assets.stashbase.ai/wikis/llm-wiki-for-papers/screenshots/cover-cb492a4a.jpg"
     },
     {
       "id": "software-architect",
