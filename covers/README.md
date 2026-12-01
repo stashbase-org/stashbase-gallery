@@ -24,3 +24,4 @@ sips -s format jpeg -s formatOptions 90 cover.png --out wikis/<id>/screenshots/c
 | exam-tutor | sand, screenshot of the tutor's dashboard: topics, mistakes, practice, and focus | light slate `#e3eaf0` |
 | cartoon-explainer-video | violet, a frame of the guide video: the character, a photo, and the sprite sheet it becomes | — |
 | client-update-writer | blue, screenshot of the client dashboard: clients, weekly status, blockers, and copyable prompts | warm gray `#ecebe7` |
+| personal-brand-kit | green, screenshot of the brand kit dashboard: core themes, ideas, drafts, published posts, and links to story, voice, and notes | warm apricot `#f4e4d6` |

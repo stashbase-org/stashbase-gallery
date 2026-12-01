@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-01",
   "wikis": [
     {
       "id": "linkedin-ghostwriter",
@@ -18,6 +18,15 @@
       "about": "Write clear, accurate client updates from your notes and reports—with one isolated folder per client. For marketers, agencies, and consultants managing multiple accounts who want every update tailored to its reader.\n\n1. Set up: say \"Set me up.\" and tell it about your work, your first client, and how you write to them. Share a past update so it can match your voice.\n\n2. Write: say \"Write this week's update for [client] from these notes.\" Paste your notes or drop reports into that client's folder. It reads only that client's profile and past updates, asks for essential missing facts, then writes and saves a draft.\n\n3. Revise and follow up: ask for edits and save lasting style tweaks as that client's default. Say \"Sent to [client].\" or log a client reply to keep statuses and blockers up to date.\n\n4. Add clients: say \"Add a client: …\" to create a dedicated folder and dashboard entry so every account stays separate.\n\nAn interactive Client Dashboard tracks every client's channel, reporting preferences, weekly status, pending client blockers, and one-click links to their profile and latest update.",
       "repo": "https://github.com/stashbase-org/template-client-update-writer",
       "screenshot": "https://assets.stashbase.ai/wikis/client-update-writer/screenshots/cover-350c6751.jpg"
+    },
+    {
+      "id": "personal-brand-kit",
+      "name": "Personal Brand Kit",
+      "category": "personal brand",
+      "description": "Keep your story, writing voice, and past posts in one place so every post sounds like you.",
+      "about": "Build a personal brand that sounds like you across LinkedIn, X, newsletters, and your bio. For consultants, designers, founders, and independent experts who want their story, themes, and writing voice in one workspace instead of repeating themselves in chat.\n\n1. Set up: say \"Set me up.\" and answer three short questions about your work, who you want to reach, your core themes, and how you want to sound.\n\n2. Learn your voice: paste 3–5 past posts that sound most like you. The Agent saves them as published and turns your openings, rhythm, and habits into an editable voice guide.\n\n3. Capture and write: say \"Note: …\" to save a client moment or observation, \"What should I write about next?\" for balanced angles across your themes, and \"Write about …\" or \"Adapt this for X.\" to draft in your voice across channels.\n\nA dashboard tracks your core themes, ideas, drafts, and published pieces, with one-click links to My story, My voice, and Notes.",
+      "repo": "https://github.com/stashbase-org/template-personal-brand-kit",
+      "screenshot": "https://assets.stashbase.ai/wikis/personal-brand-kit/screenshots/cover-8370015a.jpg"
     },
     {
       "id": "cartoon-explainer-video",
